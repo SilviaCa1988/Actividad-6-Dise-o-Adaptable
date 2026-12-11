@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar Animal Rescatado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>Rescate y Adopción Animal</h1>
+        <p>Registro de animales rescatados</p>
+    </header>
+
+    <nav class="menu">
+        <a href="index.html">Dashboard</a>
+        <a href="reportar.html">Reportar rescate</a>
+        <a href="rescates.html">Rescates</a>
+    </nav>
+
+    <main class="contenedor">
+        <section class="seccion">
+            <h2>Reportar un animal rescatado</h2>
+
+            <form>
+                <label for="nombre">Nombre del animal:</label>
+                <input type="text" id="nombre" placeholder="Ingrese el nombre">
+
+                <label for="tipo">Tipo de animal:</label>
+                <select id="tipo">
+                    <option>Perro</option>
+                    <option>Gato</option>
+                    <option>Otro</option>
+                </select>
+
+                <label for="estado">Estado del animal:</label>
+                <select id="estado">
+                    <option>Rescatado</option>
+                    <option>En tratamiento</option>
+                    <option>En adopción</option>
+                </select>
+
+                <label for="descripcion">Descripción:</label>
+                <textarea id="descripcion" placeholder="Describa el caso"></textarea>
+
+                <button type="submit" class="btn btn-primario">
+                    Registrar rescate
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>Sistema de Rescate y Adopción Animal</p>
+    </footer>
+
+</body>
+</html>
