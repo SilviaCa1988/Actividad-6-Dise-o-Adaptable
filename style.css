@@ -178,7 +178,7 @@ select {
 }
 
 /* DISEÑO ADAPTABLE */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .contenedor {
         width: 95%;
     }
